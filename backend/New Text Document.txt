@@ -1,0 +1,29 @@
+# Application
+APP_NAME=MedicalChatbot
+APP_VERSION=1.0.0
+DEBUG=True
+ENVIRONMENT=development
+
+# Gemini API - ADD YOUR KEY HERE
+GEMINI_API_KEY=YOUR_ACTUAL_GEMINI_API_KEY_HERE
+GEMINI_MODEL=gemini-1.5-pro
+
+# Security
+SECRET_KEY=your_generated_secret_key_here
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=15
+
+# Encryption
+ENCRYPTION_KEY=your_generated_encryption_key_here
+
+# Database (not needed yet, but keep for future)
+DATABASE_URL=postgresql+asyncpg://meduser:medpass@localhost:5432/medical_chatbot
+
+# CORS
+ALLOWED_ORIGINS=["http://localhost:3000", "http://localhost:5173", "http://localhost:8000"]
+
+# Rate Limiting
+RATE_LIMIT_PER_MINUTE=10
+
+# Logging
+LOG_LEVEL=INFO
